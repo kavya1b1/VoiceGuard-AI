@@ -78,6 +78,7 @@ services:
       WHISPER_PROVIDER: ${WHISPER_PROVIDER:-demo}
       WHISPER_API_BASE_URL: ${WHISPER_API_BASE_URL:-https://api.openai.com/v1}
       WHISPER_API_KEY: ${WHISPER_API_KEY:-}
+      WHISPER_MODEL: ${WHISPER_MODEL:-whisper-1}
       UPLOAD_DIR: /app/data/uploads
     ports:
       - "8000:8000"
