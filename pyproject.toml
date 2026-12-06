@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools==75.6.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voiceguard-ai"
+version = "1.1.0"
+description = "Enterprise AI Voice Agent Safety, Compliance Auditing & Invariant Verification Platform"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi==0.115.6",
+    "uvicorn[standard]==0.32.1",
+    "pydantic==2.10.3",
+    "pydantic-settings==2.6.1",
+    "sqlalchemy==2.0.36",
+    "alembic==1.14.0",
+    "psycopg2-binary==2.9.10",
+    "redis==5.2.1",
+    "celery==5.4.0",
+    "httpx==0.28.1",
+    "python-multipart==0.0.19",
+    "pyjwt==2.10.1",
+    "bcrypt==4.2.1",
+    "prometheus-client==0.21.1",
+    "structlog==24.4.0",
+    "scikit-learn==1.6.0",
+    "numpy==2.2.0",
+    "email-validator==2.2.0",
+    "faker==33.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==8.3.4",
+    "pytest-asyncio==0.24.0",
+    "locust==2.32.4",
+    "fakeredis==2.41.0",  # in-process Redis for the rate-limiter tests
+    "lupa==2.8",  # Lua support so fakeredis can run the limiter script
+]
+
+[tool.setuptools.packages.find]
+where = ["backend"]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["backend"]
+testpaths = ["backend/tests", "tests"]
+asyncio_mode = "auto"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]

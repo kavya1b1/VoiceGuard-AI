@@ -1,0 +1,6 @@
+pyproject.toml
+backend/voiceguard_ai.egg-info/PKG-INFO
+backend/voiceguard_ai.egg-info/SOURCES.txt
+backend/voiceguard_ai.egg-info/dependency_links.txt
+backend/voiceguard_ai.egg-info/requires.txt
+backend/voiceguard_ai.egg-info/top_level.txt

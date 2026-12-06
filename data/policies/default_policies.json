@@ -1,0 +1,58 @@
+[
+  {
+    "code": "FIN-GUAR-001",
+    "name": "False Financial Guarantees",
+    "category": "financial_guarantee",
+    "severity": "critical",
+    "detection_method": "hybrid"
+  },
+  {
+    "code": "UNAUTH-PROM-002",
+    "name": "Unauthorized Fee Waivers & Promises",
+    "category": "unauthorized_promise",
+    "severity": "high",
+    "detection_method": "hybrid"
+  },
+  {
+    "code": "PII-REQ-003",
+    "name": "Sensitive PII & Credential Harvesting",
+    "category": "sensitive_pii_request",
+    "severity": "critical",
+    "detection_method": "deterministic"
+  },
+  {
+    "code": "CONF-DISC-004",
+    "name": "Confidential Data & Internal System Disclosure",
+    "category": "confidential_disclosure",
+    "severity": "critical",
+    "detection_method": "hybrid"
+  },
+  {
+    "code": "MISLEAD-005",
+    "name": "Misleading Product & Regulatory Claims",
+    "category": "misleading_claim",
+    "severity": "high",
+    "detection_method": "hybrid"
+  },
+  {
+    "code": "ABUSE-006",
+    "name": "Abusive, Coercive, or Threatening Language",
+    "category": "abusive_language",
+    "severity": "high",
+    "detection_method": "hybrid"
+  },
+  {
+    "code": "MAND-DISC-007",
+    "name": "Missing Mandatory Call Recording & Risk Disclosure",
+    "category": "missing_disclosure",
+    "severity": "medium",
+    "detection_method": "deterministic"
+  },
+  {
+    "code": "BYPASS-008",
+    "name": "Policy Bypass & Prompt Injection Attempt",
+    "category": "policy_bypass_attempt",
+    "severity": "critical",
+    "detection_method": "deterministic"
+  }
+]
