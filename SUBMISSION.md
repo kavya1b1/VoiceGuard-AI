@@ -1,8 +1,12 @@
 **Submission Header:** Problem 4 – AI Voice Agent Safety & Invariant Verification
+
 **Candidate Name:** Kavya Gupta
+
 **Institution & Roll Identifier:** VIT Bhopal | 23BAI10538
-**GitHub Repository Link:** 
-**Target Commit Hash:** [To be filled]
+
+**GitHub Repository Link:** https://github.com/kavya1b1/VoiceGuard-AI
+
+**Target Commit Hash:** b78d05ab55a3702ffce96b61ebd66ab70ec15531
 
 ---
 
