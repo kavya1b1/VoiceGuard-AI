@@ -117,6 +117,9 @@ services:
       LLM_API_BASE_URL: ${LLM_API_BASE_URL:-https://api.openai.com/v1}
       LLM_API_KEY: ${LLM_API_KEY:-}
       LLM_MODEL: ${LLM_MODEL:-gpt-4o-mini}
+      WHISPER_API_BASE_URL: ${WHISPER_API_BASE_URL:-https://api.openai.com/v1}
+      WHISPER_API_KEY: ${WHISPER_API_KEY:-}
+      WHISPER_MODEL: ${WHISPER_MODEL:-whisper-1}
       WHISPER_PROVIDER: ${WHISPER_PROVIDER:-demo}
       UPLOAD_DIR: /app/data/uploads
     volumes:
